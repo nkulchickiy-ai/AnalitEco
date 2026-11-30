@@ -667,7 +667,7 @@ h1{
   letter-spacing:-.015em;
   margin-bottom:20px;
 }
-.ab-text{display:grid;gap:18px;max-width:84ch}
+.ab-text{display:grid;gap:18px;max-width:none}
 .ab-text p{font-size:16.5px;line-height:1.75;color:var(--ink-2)}
 .ab-sub{
   font-family:var(--font-body);
@@ -700,7 +700,7 @@ h1{
 .why-item p{font-size:15.5px;line-height:1.7;color:var(--ink-2);max-width:44ch}
 
 .company-text{display:grid;gap:18px}
-.company-text p{font-size:16.5px;line-height:1.75;color:var(--ink-2);max-width:84ch}
+.company-text p{font-size:16.5px;line-height:1.75;color:var(--ink-2);max-width:none}
 .co-block{margin-top:28px}
 .co-block p{font-size:16px;line-height:1.75;color:var(--ink-2)}
 .co-list{display:grid;gap:12px}
@@ -827,7 +827,7 @@ h1{
 .faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.22,1,.36,1)}
 .faq-item.open .faq-a{grid-template-rows:1fr}
 .faq-a-in{overflow:hidden;min-height:0}
-.faq-a-in p{padding:0 26px 24px;color:var(--ink-2);font-size:15.5px;line-height:1.7;max-width:84ch}
+.faq-a-in p{padding:0 26px 24px;color:var(--ink-2);font-size:15.5px;line-height:1.7;max-width:none}
 
 /* =====================================================================
    КОНТАКТЫ (компактно)
@@ -1150,7 +1150,7 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
   <div class="wrap mast-in">
     <a class="brand" href="#top" aria-label="АналитЭко — на главную">
       <span class="logo-slot" title="Место для логотипа">
-        <img src="logo_black.png" data-fallback="logo.jpeg" alt="АналитЭко">
+        <img src="logo_black.webp" alt="АналитЭко">
       </span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
@@ -1369,7 +1369,7 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
         <span class="sec-eyebrow rv">[ 02 / Лаборатория ]</span>
         <h2 class="sec-title rv-lines rv" id="h-lab"><span class="mask"><span>Лаборатория</span></span></h2>
       </div>
-      <p class="sec-note rv">аккредитация RA.RU.21СО07</p>
+      <p class="sec-note rv">аккредитация <a href="https://pub.fsa.gov.ru/ral/view/39037/accredited-entity" target="_blank" rel="noopener">RA.RU.21СО07</a></p>
     </header>
     <div class="ab-2col rv">
       <div class="ab-text" style="max-width:none">
@@ -1377,7 +1377,7 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
         <p>Экоаналитическая лаборатория осуществляет комплексные исследования атмосферного воздуха, промышленных выбросов и шума различного уровня сложности. Также лаборатория обеспечивает реализацию аналитической составляющей научно-прикладных исследований в области экологии. Квалифицированные сотрудники и высокоточное оборудование позволяют быть уверенными в высоком качестве и достоверности полученных результатов. Экоаналитическая лаборатория аккредитована национальным органом по аккредитации – Федеральной службой по аккредитации. Уникальный номер записи об аккредитации в реестре аккредитованных лиц <b>RA.RU.21СО07</b>.</p>
       </div>
       <button class="cert-open rv" style="--d:.1s" type="button" aria-label="Открыть аттестат аккредитации на весь экран" aria-haspopup="dialog" aria-controls="certificate-dialog">
-        <img class="fig-cert" src="attestat.png" alt="Аттестат аккредитации лаборатории">
+        <img class="fig-cert" src="attestat.webp" alt="Аттестат аккредитации лаборатории">
       </button>
     </div>
     <div class="status-stats rv" style="--d:.1s">
@@ -1720,8 +1720,8 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
           </table>
         </div>
       </div>
-      <div class="ind-carousel rv" style="--d:.1s" data-carousel="monitoring1.jpeg|monitoring2.jpeg|monitoring3.jpeg" role="group" aria-label="Фотографии мониторинга атмосферного воздуха">
-        <img class="ind-photo" src="foto2.jpeg" alt="Измерения атмосферного воздуха">
+      <div class="ind-carousel rv" style="--d:.1s" data-carousel="monitoring1.webp|monitoring2.webp|monitoring3.webp" role="group" aria-label="Фотографии мониторинга атмосферного воздуха">
+        <img class="ind-photo" src="monitoring1.webp" alt="Измерения атмосферного воздуха">
       </div>
     </div>
 
@@ -2014,8 +2014,8 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
           </table>
         </div>
       </div>
-      <div class="ind-carousel rv" style="--d:.1s" data-carousel="control1.jpeg|control2.jpeg|control3.jpeg" role="group" aria-label="Фотографии контроля промышленных выбросов">
-        <img class="ind-photo" src="foto2.jpeg" alt="Измерения промышленных выбросов">
+      <div class="ind-carousel rv" style="--d:.1s" data-carousel="control1.webp|control2.webp|control3.webp" role="group" aria-label="Фотографии контроля промышленных выбросов">
+        <img class="ind-photo" src="control1.webp" alt="Измерения промышленных выбросов">
       </div>
     </div>
 
@@ -2444,7 +2444,7 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
           <h4 class="ab-sub">Наша история</h4>
           <div class="tree" id="tree">
             <div class="trunk" id="trunk"></div>
-            <div class="tl b-l" data-instant="true"><span class="leaf"></span><div class="tl-card"><b>Октябрь 2026</b><span>Создание сайта и информационного портала Экоаналитической лаборатории</span></div></div>
+            <div class="tl b-l" data-instant="true"><span class="leaf"></span><div class="tl-card"><b>Ноябрь 2026</b><span>Создание сайта и информационного портала Экоаналитической лаборатории</span></div></div>
             <div class="tl b-r" data-instant="true"><span class="leaf"></span><div class="tl-card"><b>Сентябрь 2026</b><span>Успешная аккредитация Экоаналитической лаборатории в Национальной системе аккредитации</span></div></div>
             <div class="tl b-l"><span class="leaf"></span><div class="tl-card"><b>Март 2026</b><span>Создание Экоаналитической лаборатории, подготовка к аккредитации</span></div></div>
             <div class="tl b-r"><span class="leaf"></span><div class="tl-card"><b>Декабрь 2025</b><span>Принятие решения о создании компании ООО «ЦНПИ «АналитЭко»</span></div></div>
@@ -2558,7 +2558,7 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
 
 <div class="cert-dialog" id="certificate-dialog" role="dialog" aria-modal="true" aria-label="Аттестат аккредитации" hidden>
   <button class="cert-dialog-close" type="button" aria-label="Закрыть">×</button>
-  <img src="attestat.png" alt="Аттестат аккредитации лаборатории">
+  <img src="attestat.webp" alt="Аттестат аккредитации лаборатории">
 </div>
 
 <footer>
@@ -2566,7 +2566,7 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href="#top" style="display:flex;align-items:center;gap:13px">
-          <span class="logo-slot" title="Место для логотипа"><img src="logo_white.png" data-fallback="logo.jpeg" alt="АналитЭко"></span>
+          <span class="logo-slot" title="Место для логотипа"><img src="logo_white.webp" alt="АналитЭко"></span>
           <span class="brand-text"><strong>АналитЭко</strong><small>лаборатория</small></span>
         </a>
         <p class="foot-acc"><a href="https://pub.fsa.gov.ru/ral/view/39037/accredited-entity" target="_blank" rel="noopener">Уникальный номер записи об аккредитации в реестре аккредитованных лиц <b>RA.RU.21СО07</b> · ООО «ЦНПИ» АналитЭко</a></p>
@@ -2595,16 +2595,6 @@ footer{background:var(--footer-bg);color:var(--footer-ink)}
   var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $  = function(s,c){ return (c||document).querySelector(s); };
   var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
-
-  $$('.logo-slot img[data-fallback]').forEach(function(image){
-    function useFallback(){
-      if(image.dataset.fallbackApplied) return;
-      image.dataset.fallbackApplied = 'true';
-      image.src = image.dataset.fallback;
-    }
-    image.addEventListener('error', useFallback, {once:true});
-    if(image.complete && image.naturalWidth === 0) useFallback();
-  });
 
   /* Автоматические фотокарусели: пауза при наведении и в скрытой вкладке. */
   $$('.ind-carousel[data-carousel]').forEach(function(carousel){
